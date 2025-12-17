@@ -1,0 +1,87 @@
+/* style.css untuk Web Portofolio Sofi Kamelia Putri */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #cf82b3;
+  color: #e07fd8;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #dd96b4,#f18cbf);
+  color: rgb(212, 139, 209);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* Tentang */
+.about-box {
+  background: #ffe6f1;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Projects */
+.projects {
+  margin-top: 50px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  border: 2px dashed #ff9dc6;
+  transition: 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(255,150,200,0.3);
+}
+
+.project-card h3 {
+  margin: 0 0 10px;
+  color: #f0acc8;
+}
+
+/* Contact */
+.contact-box {
+  margin-top: 50px;
+  background: #e688b8;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+  color: #666;
+}
